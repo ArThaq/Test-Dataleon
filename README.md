@@ -7,9 +7,9 @@ pip install -r requirements.txt
 
 
 ## Usage
-from app.detector import DocumentTableDetector
-detector = DocumentTableDetector()
-results = detector.predict("path/to/image.jpg")
+from app.detector import DocumentTableDetector </br>
+detector = DocumentTableDetector() </br>
+results = detector.predict("path/to/image.jpg") </br>
 print(results)
 
 
